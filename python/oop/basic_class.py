@@ -15,6 +15,8 @@ class Task:
 # if __name__ == "__main__":
 #     my_task = Task(id=1, title="Update user manual", completed=False)
 #     my_task.mark_completed()
+#     print(my_task) # <__main__.Task object at 0x000001E2D3DD8590> # Default representation of the object
+#     print(my_task.completed)  # Output: True
 
 """
 Case A: Running the file directly
