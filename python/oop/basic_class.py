@@ -1,7 +1,7 @@
 class Task:
     # This is the setup method (i.e. constructor) for the Task class
     # This runs automatically when a new instance of the Task class is created
-    def __init__(self, id: int, title: str, completed: bool=False) -> None: # Type hints are added for method parameters and its return type
+    def __init__(self, id: int, title: str, completed: bool=False) -> None: # Type hints are added for method parameters and its return type # Fields with defaults should come after the fields without default
         # Initialize the instance variables with the provided values (instance attributes)
         self.id = id
         self.title = title
